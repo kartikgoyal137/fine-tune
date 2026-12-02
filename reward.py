@@ -49,7 +49,7 @@ CFG = dict(
     grad_ckpt=True,
     adam8bit=True,
     seed=0,
-    wandb=False,
+    wandb=True,
 )
 
 
